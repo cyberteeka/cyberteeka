@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1>Hi, I'm Ahmed! Passionate Cybersecurity Analyst</h1>
 
-<!--
-**cyberteeka/cyberteeka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2>👨‍💻 My Projects:</h2>
 
-Here are some ideas to get you started:
+- <b>Azure / Cloud Cybersecurity Projects</b>
+  - [Creating a Live SOC / HoneyNet in Azure](https://github.com/cyberteeka/Azure-SOC)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h2> 🤳 Connect with me:</h2>
+
+[<img align="left" alt="AhmedTarek | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
+[<img align="left" alt="AhmedTarek | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="AhmedTarek | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
+
+[twitter]: https://x.com/TheRealAhmed39
+[instagram]: https://www.instagram.com/ahmedtarek29/
+[linkedin]: https://linkedin.com
