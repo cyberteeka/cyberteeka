@@ -4,6 +4,7 @@
 
 - <b>Azure / Cloud Cybersecurity Projects</b>
   - [Creating a Live SOC / HoneyNet in Azure](https://github.com/cyberteeka/Azure-SOC)
+  - [Creating a Detection as a Code Home-Lab](https://github.com/cyberteeka/detection-engineering-home-lab)
 
 <h2> 🤳 Connect with me:</h2>
 
